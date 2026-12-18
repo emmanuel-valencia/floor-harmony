@@ -32,6 +32,7 @@
 
             --font-display: 'Montserrat', sans-serif;
             --font-serif: 'Cinzel', serif;
+            --font-logo: 'Cinzel', serif;
 
             --radius-md: 4px;
             --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.04);
@@ -318,13 +319,13 @@
             opacity: 0;
         }
 
-        /* Floating CTA for Mobile */
+        /* Floating CTA for Mobile (Hidden on Desktop) */
         .floating-cta {
             display: none;
         }
 
         /* ========================================= */
-        /* 05. AWWWARDS "ALCOVE" SPLIT HERO SECTION  */
+        /* 05. AWWWARDS HERO SECTION                 */
         /* ========================================= */
         .hero-alcove {
             position: relative;
@@ -335,7 +336,7 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            background-color: #000;
+            background-color: #0E1A1F;
         }
 
         .hero-bg-video {
@@ -353,6 +354,135 @@
             display: none;
         }
 
+        /* Mobile/Tablet Editorial Scrim & Overlay (Hidden on Desktop) */
+        .hero-mobile-scrim {
+            display: none;
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            background: linear-gradient(180deg,
+                    rgba(14, 26, 31, 0.14) 0%,
+                    rgba(14, 26, 31, 0.02) 38%,
+                    rgba(14, 26, 31, 0.62) 70%,
+                    rgba(14, 26, 31, 0.94) 100%);
+            pointer-events: none;
+        }
+
+        .mobile-editorial-hero {
+            display: none;
+            position: relative;
+            z-index: 4;
+            width: 100%;
+            height: 100%;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: flex-start;
+            text-align: left;
+            padding: 120px 6vw 36px;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--brand-gold);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .eyebrow-line {
+            width: 24px;
+            height: 1px;
+            background-color: var(--brand-gold);
+            display: inline-block;
+        }
+
+        .hero-editorial-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.15rem, 8.8vw, 3.6rem);
+            font-weight: 600;
+            line-height: 1.08;
+            letter-spacing: 1px;
+            color: #FFFFFF;
+            margin-bottom: 12px;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+        }
+
+        .hero-editorial-desc {
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: rgba(255, 255, 255, 0.86);
+            max-width: 360px;
+            margin-bottom: 22px;
+            font-weight: 400;
+        }
+
+        .hero-editorial-cta-wrap {
+            width: 100%;
+            max-width: 420px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .btn-luxury-primary {
+            width: 100%;
+            min-height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--brand-gold);
+            color: #0F1D22;
+            padding: 15px 24px;
+            font-size: 0.82rem;
+            font-weight: 800;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            border-radius: 3px;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+            transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+
+        .btn-luxury-primary:active {
+            transform: scale(0.98);
+        }
+
+        .hero-editorial-footer {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 2px;
+        }
+
+        .hero-text-link {
+            color: rgba(255, 255, 255, 0.88);
+            font-size: 0.74rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.65);
+            padding-bottom: 3px;
+        }
+
+        .hero-scroll-hint {
+            color: rgba(255, 255, 255, 0.55);
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .m-reveal {
+            opacity: 0;
+            transform: translateY(22px);
+        }
+
+        /* Desktop Alcove Layout */
         .hero-focal-container {
             position: relative;
             z-index: 3;
@@ -427,10 +557,6 @@
             height: 100%;
             object-fit: cover;
             filter: brightness(1.1) contrast(1.05);
-        }
-
-        .mobile-center-vid {
-            display: none;
         }
 
         .hero-actions {
@@ -603,7 +729,6 @@
             width: 100%;
             height: 100%;
             background-color: rgba(13, 59, 69, 0.85);
-            /* Deep Teal Overlay */
             z-index: 2;
         }
 
@@ -1074,19 +1199,36 @@
         }
 
         /* ========================================= */
-        /* 14. DYNAMIC MOBILE RESPONSIVE ENGINEERING */
+        /* 14. TABLET & MOBILE EDITORIAL HERO        */
         /* ========================================= */
         @media (max-width: 1024px) {
 
-            /* Show vertical FHmainvid.MP4 on both Tablets and Phones */
-            .desktop-center-vid,
-            .desktop-bg-vid {
+            /* Switch to full-bleed vertical FHmainvid.mp4 editorial layout */
+            .hero-alcove {
+                height: 100vh;
+                height: 100dvh;
+                min-height: 580px;
+                padding: 0;
+                justify-content: flex-end;
+            }
+
+            .desktop-bg-vid,
+            .hero-focal-container,
+            .hero-actions {
                 display: none !important;
             }
 
-            .mobile-center-vid,
             .mobile-bg-vid {
                 display: block !important;
+                filter: brightness(0.96) contrast(1.04);
+            }
+
+            .hero-mobile-scrim {
+                display: block !important;
+            }
+
+            .mobile-editorial-hero {
+                display: flex !important;
             }
 
             .options-grid {
@@ -1122,7 +1264,7 @@
 
         @media (max-width: 768px) {
 
-            /* Fix Header Bleed: Solid White Background */
+            /* Sticky White Mobile Header (Kept Exactly As You Like It) */
             .top-bar {
                 display: none !important;
             }
@@ -1175,76 +1317,9 @@
                 margin-top: 5px;
             }
 
-            /* Fix Mobile Overlap & Scrambled Hero Text */
-            .hero-alcove {
-                padding-top: 100px;
-                padding-bottom: 50px;
-                height: auto;
-                min-height: 100vh;
-                justify-content: flex-start;
-            }
-
-            .hero-focal-container {
-                flex-direction: column;
-                gap: 15px;
-                align-items: center;
-            }
-
-            .focal-text {
-                font-size: 3.2rem;
-                letter-spacing: 2px;
-                margin: 0;
-                line-height: 1;
-            }
-
-            .center-window {
-                width: 85vw;
-                max-width: 350px;
-                aspect-ratio: 4/5;
-                margin: 10px 0;
-            }
-
-            /* Fix Absolute Positioning Overlap & Blue Link */
-            .hero-actions {
-                position: relative;
-                bottom: auto;
-                margin-top: 30px;
-                padding: 0 20px;
-                width: 100%;
-                z-index: 10;
-            }
-
-            .hero-subtext {
-                font-size: 0.9rem;
-                margin-bottom: 20px;
-            }
-
-            .btn-row {
-                flex-direction: column;
-                gap: 15px;
-                width: 100%;
-                align-items: center;
-            }
-
-            .btn-solid {
-                width: 100%;
-                max-width: 320px;
-                text-align: center;
-            }
-
-            .btn-text {
-                width: 100%;
-                text-align: center;
-                color: var(--text-light) !important;
-                text-decoration: none !important;
-                font-size: 0.9rem;
-                padding: 10px;
-                border: none;
-            }
-
-            .btn-text:hover {
-                color: var(--brand-gold) !important;
-                border: none;
+            /* Tighter Mobile Hero Spacing Above iPhone Safari Bar */
+            .mobile-editorial-hero {
+                padding: 95px 24px 26px;
             }
 
             /* Horizontal Scroll Snapping */
@@ -1355,26 +1430,36 @@
                 color: var(--brand-gold);
             }
 
-            /* Floating CTA CSS */
+            /* Smart Floating CTA Pill: Hidden in Hero, Appears on Scroll */
             .floating-cta {
                 display: flex;
                 align-items: center;
                 justify-content: center;
                 position: fixed;
-                bottom: 35px;
+                bottom: 24px;
                 right: 20px;
                 z-index: 990;
                 background: var(--brand-gold);
-                color: #000;
-                padding: 10px 20px;
+                color: #0F1D22;
+                padding: 12px 22px;
                 border-radius: 30px;
                 font-weight: 800;
                 font-family: var(--font-display);
                 text-transform: uppercase;
-                letter-spacing: 1px;
-                font-size: 0.75rem;
-                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-                border: 2px solid var(--brand-gold);
+                letter-spacing: 1.5px;
+                font-size: 0.72rem;
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+                border: 1px solid rgba(255, 255, 255, 0.25);
+                opacity: 0;
+                pointer-events: none;
+                transform: translateY(18px);
+                transition: opacity 0.35s ease, transform 0.35s ease;
+            }
+
+            .floating-cta.show-pill {
+                opacity: 1;
+                pointer-events: auto;
+                transform: translateY(0);
             }
         }
 
@@ -1404,7 +1489,7 @@
     <div class="cursor-dot" id="cursor-dot"></div>
     <div class="cursor-ring" id="cursor-ring"></div>
 
-    <!-- FLOATING MOBILE CTA -->
+    <!-- FLOATING MOBILE CTA (Only appears after scrolling past hero) -->
     <a href="#quote" class="floating-cta hover-target">Get Estimate</a>
 
     <!-- GSAP FULL SCREEN MOBILE MENU -->
@@ -1462,17 +1547,45 @@
     </header>
 
     <main>
-        <!-- AWWWARDS "ALCOVE" SPLIT HERO SECTION -->
+        <!-- AWWWARDS HERO SECTION -->
         <section class="hero-alcove">
             <!-- Desktop Background Video -->
             <video autoplay muted loop playsinline class="hero-bg-video desktop-bg-vid">
                 <source src="living-room.mp4" type="video/mp4">
             </video>
-            <!-- Phone & Tablet Background Video -->
+            <!-- Phone & Tablet Full-Bleed Vertical Video -->
             <video autoplay muted loop playsinline class="hero-bg-video mobile-bg-vid">
                 <source src="FHmainvid.mp4" type="video/mp4">
             </video>
 
+            <!-- Soft Bottom Scrim for Phone & Tablet Readability -->
+            <div class="hero-mobile-scrim"></div>
+
+            <!-- NEW AWWWARDS MOBILE & TABLET EDITORIAL HERO -->
+            <div class="mobile-editorial-hero">
+                <div class="hero-eyebrow m-reveal">
+                    <span class="eyebrow-line"></span>
+                    <span>★ 5.0 Google &bull; Denver &amp; Lakewood</span>
+                </div>
+                <h1 class="hero-editorial-title m-reveal">
+                    Premium Carpet<br>Installation
+                </h1>
+                <p class="hero-editorial-desc m-reveal">
+                    Shop-at-home samples and wholesale mill pricing, installed by our in-house family crew.
+                </p>
+                <div class="hero-editorial-cta-wrap m-reveal">
+                    <a href="#quote" class="btn-luxury-primary hover-target">
+                        <span>Get Free Estimate</span>
+                        <span>&rarr;</span>
+                    </a>
+                    <div class="hero-editorial-footer">
+                        <a href="#process" class="hero-text-link hover-target">See Our Process</a>
+                        <span class="hero-scroll-hint">Scroll &darr;</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESKTOP ALCOVE LAYOUT (Unchanged) -->
             <div class="hero-focal-container">
                 <div class="focal-text">PREMIUM</div>
 
@@ -1481,13 +1594,9 @@
                     <div class="bracket tr"></div>
                     <div class="bracket bl"></div>
                     <div class="bracket br"></div>
-                    <!-- Desktop Video (Cat) -->
+                    <!-- Desktop Video -->
                     <video autoplay muted loop playsinline class="center-video desktop-center-vid">
                         <source src="elite_comfort_final.mp4" type="video/mp4">
-                    </video>
-                    <!-- Phone & Tablet Video -->
-                    <video autoplay muted loop playsinline class="center-video mobile-center-vid">
-                        <source src="FHmainvid.mp4" type="video/mp4">
                     </video>
                 </div>
 
@@ -1858,16 +1967,30 @@
                 target.addEventListener('mouseleave', () => cursorRing.classList.remove('hover-active'));
             });
 
-            // 3. Sticky Header
+            // 3. Sticky Header & Smart Floating Pill (Hide in Hero & at Quote Form)
             const header = document.querySelector('.site-header');
+            const floatingCta = document.querySelector('.floating-cta');
+            const heroSection = document.querySelector('.hero-alcove');
+            const quoteSection = document.getElementById('quote');
+
             window.addEventListener('scroll', () => {
                 if (window.scrollY > 50) header.classList.add('scrolled');
                 else header.classList.remove('scrolled');
+
+                if (floatingCta && heroSection) {
+                    const pastHero = window.scrollY > (heroSection.offsetHeight - 150);
+                    const atQuote = quoteSection ? (quoteSection.getBoundingClientRect().top < window.innerHeight - 100) : false;
+
+                    if (pastHero && !atQuote) {
+                        floatingCta.classList.add('show-pill');
+                    } else {
+                        floatingCta.classList.remove('show-pill');
+                    }
+                }
             });
 
             // 4. GSAP Advanced Mobile Menu (WITH DEDICATED CLOSE BUTTON)
             const mobileToggle = document.getElementById('mobile-toggle');
-            const mobileMenu = document.getElementById('mobile-menu');
             const menuLinks = document.querySelectorAll('.mobile-overlay-links a');
             const closeOverlayBtn = document.getElementById('close-overlay');
 
@@ -1903,10 +2026,21 @@
             // 5. ADVANCED GSAP SCROLL REVEALS
             gsap.registerPlugin(ScrollTrigger);
 
+            // Desktop Hero Reveal
             const heroTl = gsap.timeline();
             heroTl.to('.center-window', { opacity: 1, scale: 1, duration: 1.5, ease: "power4.out" })
                 .to('.focal-text', { opacity: 1, y: 0, duration: 1, ease: "power3.out", stagger: 0.2 }, "-=1")
                 .to('.hero-actions', { opacity: 1, y: 0, duration: 1, ease: "power2.out" }, "-=0.5");
+
+            // Mobile & Tablet Editorial Hero Reveal (Fast & Smooth)
+            gsap.to('.m-reveal', {
+                opacity: 1,
+                y: 0,
+                duration: 0.9,
+                stagger: 0.12,
+                delay: 0.15,
+                ease: "power3.out"
+            });
 
             document.querySelectorAll('.gs-fade-up').forEach(elem => {
                 gsap.fromTo(elem,
