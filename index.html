@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Floor Harmony | Premium Denver Carpet Installation</title>
+    <title>Floor Harmony | Honest Denver & Lakewood Carpet Installation</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <meta name="description"
-        content="Expert flooring installation in Lakewood and Denver. Premium carpet direct to your door, installed by our in-house family crew. Free measurements and shop-at-home service.">
+        content="Honest, local carpet installation in Lakewood and Denver. Free home measurements, builder-grade to upgraded plush samples brought to your door, and fair solo-installer pricing.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -25,6 +25,7 @@
             --bg-slate-hover: #112025;
 
             --brand-gold: #C5A059;
+            --brand-gold-light: #DFC080;
 
             --text-main: #2A2A2A;
             --text-muted: #666666;
@@ -69,7 +70,7 @@
         }
 
         p {
-            font-size: 1.05rem;
+            font-size: 1.02rem;
             font-weight: 400;
             color: var(--text-muted);
             line-height: 1.7;
@@ -172,7 +173,7 @@
             left: 0;
             width: 100%;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(255, 255, 255, 0.96);
             backdrop-filter: blur(10px);
             padding: 10px 5vw;
             display: flex;
@@ -348,6 +349,7 @@
             object-fit: cover;
             z-index: 1;
             filter: brightness(0.4) contrast(1.1);
+            transform-origin: center center;
         }
 
         .mobile-bg-vid {
@@ -361,10 +363,10 @@
             inset: 0;
             z-index: 2;
             background: linear-gradient(180deg,
-                    rgba(14, 26, 31, 0.14) 0%,
-                    rgba(14, 26, 31, 0.02) 38%,
-                    rgba(14, 26, 31, 0.62) 70%,
-                    rgba(14, 26, 31, 0.94) 100%);
+                    rgba(14, 26, 31, 0.12) 0%,
+                    rgba(14, 26, 31, 0.0) 36%,
+                    rgba(14, 26, 31, 0.65) 70%,
+                    rgba(14, 26, 31, 0.95) 100%);
             pointer-events: none;
         }
 
@@ -375,10 +377,100 @@
             width: 100%;
             height: 100%;
             flex-direction: column;
-            justify-content: flex-end;
+            justify-content: space-between;
             align-items: flex-start;
             text-align: left;
-            padding: 120px 6vw 36px;
+            padding: 96px 6vw 32px;
+        }
+
+        /* Flying Glassmorphic 5.0 Google Review Pill */
+        .google-fly-badge {
+            position: relative;
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 15px;
+            border-radius: 999px;
+            background: rgba(14, 26, 31, 0.68);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(197, 160, 89, 0.45);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+            color: #FFFFFF;
+            opacity: 0;
+            transform: translateX(-45px) scale(0.92);
+        }
+
+        .google-fly-badge::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 65%;
+            height: 100%;
+            background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+            animation: luxurySheen 5s infinite;
+        }
+
+        .g-icon-wrap {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .g-icon-wrap svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .badge-copy {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .badge-stars {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            color: #F4C150;
+            font-size: 0.72rem;
+            letter-spacing: 1px;
+        }
+
+        .badge-stars .star-pop {
+            display: inline-block;
+            opacity: 0;
+            transform: scale(0.3);
+        }
+
+        .badge-rating-num {
+            color: #FFFFFF;
+            font-weight: 800;
+            font-size: 0.72rem;
+            margin-left: 5px;
+        }
+
+        .badge-sub {
+            font-size: 0.62rem;
+            font-weight: 600;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.78);
+            margin-top: 2px;
+        }
+
+        .hero-bottom-stack {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
         }
 
         .hero-eyebrow {
@@ -386,11 +478,11 @@
             align-items: center;
             gap: 10px;
             color: var(--brand-gold);
-            font-size: 0.7rem;
+            font-size: 0.68rem;
             font-weight: 700;
             letter-spacing: 2.5px;
             text-transform: uppercase;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
 
         .eyebrow-line {
@@ -400,9 +492,10 @@
             display: inline-block;
         }
 
+        /* Masked Editorial Title Reveal */
         .hero-editorial-title {
             font-family: var(--font-serif);
-            font-size: clamp(2.15rem, 8.8vw, 3.6rem);
+            font-size: clamp(2.1rem, 8.6vw, 3.5rem);
             font-weight: 600;
             line-height: 1.08;
             letter-spacing: 1px;
@@ -411,12 +504,22 @@
             text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
         }
 
+        .line-mask {
+            display: block;
+            overflow: hidden;
+        }
+
+        .line-inner {
+            display: block;
+            transform: translateY(115%);
+        }
+
         .hero-editorial-desc {
             font-size: 0.92rem;
             line-height: 1.55;
-            color: rgba(255, 255, 255, 0.86);
+            color: rgba(255, 255, 255, 0.88);
             max-width: 360px;
-            margin-bottom: 22px;
+            margin-bottom: 20px;
             font-weight: 400;
         }
 
@@ -429,13 +532,15 @@
         }
 
         .btn-luxury-primary {
+            position: relative;
+            overflow: hidden;
             width: 100%;
             min-height: 52px;
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 10px;
-            background-color: var(--brand-gold);
+            background: linear-gradient(135deg, var(--brand-gold) 0%, #B38B40 100%);
             color: #0F1D22;
             padding: 15px 24px;
             font-size: 0.82rem;
@@ -443,12 +548,37 @@
             letter-spacing: 2.2px;
             text-transform: uppercase;
             border-radius: 3px;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
-            transition: transform 0.25s ease, background-color 0.25s ease;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+            transition: transform 0.25s ease;
+        }
+
+        .btn-luxury-primary::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 55%;
+            height: 100%;
+            background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+            animation: luxurySheen 4.5s infinite 1.5s;
         }
 
         .btn-luxury-primary:active {
             transform: scale(0.98);
+        }
+
+        @keyframes luxurySheen {
+            0% {
+                left: -120%;
+            }
+
+            28% {
+                left: 160%;
+            }
+
+            100% {
+                left: 160%;
+            }
         }
 
         .hero-editorial-footer {
@@ -460,26 +590,51 @@
         }
 
         .hero-text-link {
-            color: rgba(255, 255, 255, 0.88);
-            font-size: 0.74rem;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.72rem;
             font-weight: 600;
             letter-spacing: 2px;
             text-transform: uppercase;
-            border-bottom: 1px solid rgba(197, 160, 89, 0.65);
+            border-bottom: 1px solid rgba(197, 160, 89, 0.7);
             padding-bottom: 3px;
         }
 
         .hero-scroll-hint {
-            color: rgba(255, 255, 255, 0.55);
-            font-size: 0.68rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.66rem;
             font-weight: 600;
             letter-spacing: 2px;
             text-transform: uppercase;
         }
 
+        .scroll-pulse-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: var(--brand-gold);
+            animation: pulseDot 1.8s infinite ease-in-out;
+        }
+
+        @keyframes pulseDot {
+
+            0%,
+            100% {
+                opacity: 0.3;
+                transform: translateY(-2px);
+            }
+
+            50% {
+                opacity: 1;
+                transform: translateY(3px);
+            }
+        }
+
         .m-reveal {
             opacity: 0;
-            transform: translateY(22px);
+            transform: translateY(20px);
         }
 
         /* Desktop Alcove Layout */
@@ -561,13 +716,13 @@
 
         .hero-actions {
             position: absolute;
-            bottom: 8vh;
+            bottom: 6vh;
             z-index: 3;
             text-align: center;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 20px;
+            gap: 16px;
             opacity: 0;
             transform: translateY(20px);
             width: 100%;
@@ -575,7 +730,7 @@
 
         .hero-subtext {
             color: rgba(255, 255, 255, 0.9);
-            font-size: 1rem;
+            font-size: 0.95rem;
             letter-spacing: 3px;
             text-transform: uppercase;
             font-weight: 600;
@@ -591,7 +746,7 @@
 
         .btn-solid {
             background: var(--brand-gold);
-            color: #fff;
+            color: #0F1D22;
             padding: 15px 35px;
             font-size: 0.85rem;
             font-weight: 800;
@@ -604,6 +759,7 @@
 
         .btn-solid:hover {
             background: var(--bg-slate-teal);
+            color: #FFFFFF;
         }
 
         .btn-text {
@@ -625,10 +781,10 @@
         }
 
         /* ========================================= */
-        /* 06. FLOORING OPTIONS GRID                 */
+        /* 06. CARPET & FLOORING OPTIONS (2x2 GRID)  */
         /* ========================================= */
         .options-section {
-            padding: 120px 5vw;
+            padding: 110px 5vw;
             background-color: var(--bg-page);
             text-align: center;
         }
@@ -641,64 +797,64 @@
 
         .section-header h2 {
             font-family: var(--font-logo);
-            font-size: clamp(2.5rem, 4vw, 3.5rem);
-            margin-bottom: 20px;
+            font-size: clamp(2.1rem, 4vw, 3.3rem);
+            margin-bottom: 18px;
             color: var(--bg-slate-teal);
+            line-height: 1.15;
         }
 
         .section-header p {
-            font-size: 1.1rem;
-            max-width: 700px;
+            font-size: 1.05rem;
+            max-width: 680px;
             margin: 0 auto;
         }
 
         .options-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-            max-width: 1300px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            max-width: 1150px;
             margin: 0 auto;
         }
 
         .option-card {
             background: var(--bg-white);
-            padding: 40px 30px;
+            padding: 42px 34px;
             border-radius: var(--radius-md);
             transition: var(--transition);
             box-shadow: var(--shadow-soft);
             text-align: left;
-            border: 1px solid rgba(0, 0, 0, 0.02);
+            border: 1px solid rgba(24, 43, 50, 0.06);
+            border-top: 3px solid var(--brand-gold);
             opacity: 0;
             transform: translateY(30px);
         }
 
         .option-card:hover {
-            transform: translateY(-8px);
+            transform: translateY(-6px);
             box-shadow: var(--shadow-hover);
-            border-color: rgba(13, 59, 69, 0.1);
         }
 
-        .option-icon {
-            margin-bottom: 20px;
-            width: 45px;
-            height: 45px;
-        }
-
-        .option-icon svg {
-            width: 100%;
-            height: 100%;
-            fill: var(--brand-gold);
+        .tier-label {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--brand-gold);
+            margin-bottom: 10px;
         }
 
         .option-card h3 {
-            font-size: 1.3rem;
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
             margin-bottom: 12px;
             color: var(--bg-slate-teal);
         }
 
         .option-card p {
-            font-size: 0.95rem;
-            line-height: 1.6;
+            font-size: 0.96rem;
+            line-height: 1.65;
         }
 
         /* ========================================= */
@@ -706,10 +862,11 @@
         /* ========================================= */
         .process-section {
             position: relative;
-            padding: 120px 5vw;
+            padding: 110px 5vw;
             text-align: center;
             color: var(--text-light);
             overflow: hidden;
+            background-color: var(--bg-slate-teal);
         }
 
         .process-bg-video {
@@ -728,7 +885,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background-color: rgba(13, 59, 69, 0.85);
+            background-color: rgba(13, 40, 48, 0.88);
             z-index: 2;
         }
 
@@ -742,26 +899,26 @@
         .process-section h2 {
             color: var(--text-light);
             font-family: var(--font-logo);
-            font-size: 3.5rem;
+            font-size: clamp(2.2rem, 4vw, 3.4rem);
         }
 
         .process-section p {
-            color: rgba(255, 255, 255, 0.8);
+            color: rgba(255, 255, 255, 0.82);
         }
 
         .process-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 30px;
-            margin-top: 60px;
+            gap: 28px;
+            margin-top: 55px;
         }
 
         .process-step {
-            padding: 40px 30px;
+            padding: 38px 28px;
             text-align: center;
-            background: rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.06);
             border-radius: var(--radius-md);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.12);
             opacity: 0;
             transform: translateY(30px);
             backdrop-filter: blur(10px);
@@ -769,30 +926,30 @@
 
         .step-number {
             font-family: var(--font-logo);
-            font-size: 3rem;
+            font-size: 2.8rem;
             color: var(--brand-gold);
             font-weight: 700;
-            margin-bottom: 15px;
+            margin-bottom: 14px;
             display: block;
         }
 
         .process-step h3 {
             color: var(--text-light);
-            font-size: 1.2rem;
-            margin-bottom: 15px;
+            font-size: 1.15rem;
+            margin-bottom: 12px;
         }
 
         .process-step p {
-            color: rgba(255, 255, 255, 0.8);
-            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.82);
+            font-size: 0.94rem;
             line-height: 1.6;
         }
 
         /* ========================================= */
-        /* 08. VISUAL SERVICES GRID (NEW DOM)        */
+        /* 08. CLEAN LUXURY SERVICES (NO VIDEOS)     */
         /* ========================================= */
         .services-section {
-            padding: 120px 5vw;
+            padding: 110px 5vw;
             background-color: var(--bg-white);
             text-align: center;
         }
@@ -800,14 +957,14 @@
         .services-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 30px;
+            gap: 26px;
             max-width: 1300px;
             margin: 0 auto;
         }
 
         .service-card {
             background: var(--bg-page);
-            border: 1px solid rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(24, 43, 50, 0.07);
             border-radius: var(--radius-md);
             text-align: left;
             position: relative;
@@ -815,54 +972,61 @@
             transition: var(--transition);
             display: flex;
             flex-direction: column;
+            padding: 38px 30px;
             opacity: 0;
             transform: translateY(30px);
             box-shadow: var(--shadow-soft);
         }
 
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--bg-slate-teal), var(--brand-gold));
+        }
+
         .service-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
             box-shadow: var(--shadow-hover);
         }
 
-        .service-media {
-            width: 100%;
-            height: 220px;
-            overflow: hidden;
+        .service-icon-box {
+            width: 48px;
+            height: 48px;
+            border-radius: 4px;
+            background-color: var(--bg-slate-teal);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 22px;
         }
 
-        .service-media video,
-        .service-media img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.8s ease;
-        }
-
-        .service-card:hover .service-media video {
-            transform: scale(1.05);
-        }
-
-        .service-content {
-            padding: 30px;
+        .service-icon-box svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--brand-gold);
         }
 
         .service-content h3 {
-            font-size: 1.3rem;
-            margin-bottom: 15px;
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            margin-bottom: 12px;
             color: var(--bg-slate-teal);
         }
 
         .service-content p {
-            font-size: 0.95rem;
-            line-height: 1.6;
+            font-size: 0.94rem;
+            line-height: 1.65;
         }
 
         /* ========================================= */
         /* 09. CRAFTSMANSHIP GALLERY                 */
         /* ========================================= */
         .gallery-section {
-            padding: 120px 5vw;
+            padding: 110px 5vw;
             background-color: var(--bg-page);
             text-align: center;
         }
@@ -877,10 +1041,11 @@
 
         .gallery-item {
             position: relative;
-            height: 450px;
+            height: 430px;
             border-radius: var(--radius-md);
             overflow: hidden;
             box-shadow: var(--shadow-soft);
+            background-color: var(--bg-slate-teal);
             opacity: 0;
             transform: scale(0.95);
         }
@@ -902,13 +1067,13 @@
             left: 0;
             width: 100%;
             padding: 40px 20px 20px;
-            background: linear-gradient(to top, rgba(24, 43, 50, 0.9) 0%, transparent 100%);
+            background: linear-gradient(to top, rgba(24, 43, 50, 0.92) 0%, transparent 100%);
             text-align: left;
         }
 
         .gallery-info h3 {
             font-family: var(--font-logo);
-            font-size: 1.4rem;
+            font-size: 1.35rem;
             color: var(--text-light);
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -946,7 +1111,7 @@
 
         .territory-info h2 {
             font-family: var(--font-logo);
-            font-size: 3rem;
+            font-size: clamp(2rem, 3.2vw, 2.8rem);
             margin-bottom: 30px;
             color: var(--bg-slate-teal);
             opacity: 0;
@@ -975,7 +1140,7 @@
         }
 
         .region h4 {
-            font-size: 1.2rem;
+            font-size: 1.15rem;
             margin-bottom: 5px;
             color: var(--bg-slate-teal);
         }
@@ -984,17 +1149,17 @@
         /* 11. FAQ ACCORDION SECTION                 */
         /* ========================================= */
         .faq-section {
-            padding: 120px 5vw;
+            padding: 110px 5vw;
             background-color: var(--bg-white);
             text-align: center;
         }
 
         .faq-container {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
             text-align: left;
             background: var(--bg-page);
-            padding: 50px;
+            padding: 45px;
             border-radius: var(--radius-md);
             box-shadow: var(--shadow-soft);
             opacity: 0;
@@ -1002,8 +1167,8 @@
         }
 
         .faq-item {
-            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-            padding: 25px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            padding: 22px 0;
         }
 
         .faq-item:last-child {
@@ -1011,12 +1176,13 @@
         }
 
         .faq-question {
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             font-weight: 700;
             color: var(--bg-slate-teal);
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 15px;
         }
 
         .faq-icon {
@@ -1024,15 +1190,17 @@
             color: var(--brand-gold);
             transition: 0.3s;
             font-weight: 300;
+            flex-shrink: 0;
         }
 
         .faq-answer {
             max-height: 0;
             overflow: hidden;
             transition: max-height 0.4s ease;
-            margin-top: 15px;
+            margin-top: 12px;
             color: var(--text-muted);
-            line-height: 1.6;
+            line-height: 1.65;
+            font-size: 0.96rem;
         }
 
         .faq-item.active .faq-icon {
@@ -1041,7 +1209,7 @@
         }
 
         /* ========================================= */
-        /* 12. REVIEWS & QUOTE FORM                  */
+        /* 12. GOOGLE REVIEWS & QUOTE FORM           */
         /* ========================================= */
         .reviews-quote-wrap {
             display: grid;
@@ -1050,19 +1218,68 @@
         }
 
         .reviews-half {
-            padding: 120px 5vw;
+            padding: 100px 5vw;
             background-color: var(--bg-page);
             display: flex;
             flex-direction: column;
             justify-content: center;
         }
 
+        .google-reviews-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(24, 43, 50, 0.1);
+        }
+
+        .google-score-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .google-score-title {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            color: var(--bg-slate-teal);
+            line-height: 1.2;
+        }
+
+        .google-score-sub {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .google-verify-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--bg-slate-teal);
+            border: 1px solid var(--brand-gold);
+            padding: 9px 15px;
+            border-radius: 3px;
+        }
+
+        .google-verify-btn:hover {
+            background: var(--brand-gold);
+            color: #0F1D22;
+        }
+
         .review-card {
             background: var(--bg-white);
-            border: 1px solid rgba(0, 0, 0, 0.03);
-            padding: 40px;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            padding: 32px;
             border-radius: var(--radius-md);
-            margin-bottom: 25px;
+            margin-bottom: 20px;
             box-shadow: var(--shadow-soft);
             transition: var(--transition);
             opacity: 0;
@@ -1070,33 +1287,48 @@
         }
 
         .review-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-4px);
+        }
+
+        .review-top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
         }
 
         .dynamic-stars {
-            color: var(--brand-gold);
-            font-size: 1.2rem;
-            margin-bottom: 15px;
+            color: #F4B400;
+            font-size: 1.1rem;
             letter-spacing: 2px;
+        }
+
+        .verified-google-tag {
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--text-muted);
         }
 
         .review-text {
             font-style: italic;
-            margin-bottom: 15px;
+            margin-bottom: 14px;
             color: var(--text-main);
-            font-size: 1.1rem;
+            font-size: 1rem;
+            line-height: 1.65;
         }
 
         .review-author {
             font-weight: 700;
             color: var(--bg-slate-teal);
             text-transform: uppercase;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             letter-spacing: 1px;
         }
 
         .quote-half {
-            padding: 120px 5vw;
+            padding: 100px 5vw;
             background-color: var(--bg-slate-teal);
             display: flex;
             flex-direction: column;
@@ -1107,40 +1339,48 @@
         .quote-box {
             width: 100%;
             max-width: 500px;
-            background: rgba(255, 255, 255, 0.02);
-            padding: 50px;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 48px 40px;
             border-radius: var(--radius-md);
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             opacity: 0;
             transform: scale(0.95);
         }
 
         .quote-box h2 {
             font-family: var(--font-logo);
-            font-size: 2.5rem;
-            margin-bottom: 30px;
+            font-size: 2.3rem;
+            margin-bottom: 10px;
             text-align: center;
             color: var(--text-light);
+        }
+
+        .quote-sub {
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.72);
+            margin-bottom: 28px;
         }
 
         .quote-form {
             display: flex;
             flex-direction: column;
-            gap: 20px;
+            gap: 16px;
         }
 
         .quote-form input,
         .quote-form select {
             width: 100%;
-            height: 55px;
+            height: 54px;
             background: var(--bg-white);
             border: 1px solid transparent;
             color: var(--text-main);
-            padding: 0 20px;
+            padding: 0 18px;
             border-radius: 4px;
             transition: var(--transition);
             font-family: var(--font-display);
             font-weight: 500;
+            font-size: 0.95rem;
         }
 
         .quote-form input:focus,
@@ -1151,16 +1391,17 @@
 
         .quote-btn {
             background-color: var(--brand-gold);
-            color: #fff;
-            padding: 20px;
+            color: #0F1D22;
+            padding: 18px;
             font-weight: 800;
             font-family: var(--font-display);
             text-transform: uppercase;
             border: none;
             border-radius: 4px;
             transition: 0.3s;
-            margin-top: 10px;
+            margin-top: 8px;
             letter-spacing: 2px;
+            font-size: 0.85rem;
         }
 
         .quote-btn:hover {
@@ -1202,8 +1443,6 @@
         /* 14. TABLET & MOBILE EDITORIAL HERO        */
         /* ========================================= */
         @media (max-width: 1024px) {
-
-            /* Switch to full-bleed vertical FHmainvid.mp4 editorial layout */
             .hero-alcove {
                 height: 100vh;
                 height: 100dvh;
@@ -1220,7 +1459,8 @@
 
             .mobile-bg-vid {
                 display: block !important;
-                filter: brightness(0.96) contrast(1.04);
+                filter: brightness(0.95) contrast(1.04);
+                transform: scale(1.1);
             }
 
             .hero-mobile-scrim {
@@ -1231,26 +1471,14 @@
                 display: flex !important;
             }
 
-            .options-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .process-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .services-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
+            .options-grid,
+            .process-grid,
+            .services-grid,
             .gallery-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .map-section {
-                grid-template-columns: 1fr;
-            }
-
+            .map-section,
             .reviews-quote-wrap {
                 grid-template-columns: 1fr;
             }
@@ -1317,9 +1545,9 @@
                 margin-top: 5px;
             }
 
-            /* Tighter Mobile Hero Spacing Above iPhone Safari Bar */
+            /* Mobile Hero Safe Spacing Above Safari Bar */
             .mobile-editorial-hero {
-                padding: 95px 24px 26px;
+                padding: 92px 22px 24px;
             }
 
             /* Horizontal Scroll Snapping */
@@ -1357,27 +1585,27 @@
             .process-step {
                 position: sticky;
                 margin-bottom: 20px;
-                height: 320px;
+                height: 310px;
                 display: flex;
                 flex-direction: column;
                 justify-content: center;
-                box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.2);
+                box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.25);
             }
 
             .process-step:nth-child(1) {
-                top: 100px;
+                top: 95px;
             }
 
             .process-step:nth-child(2) {
-                top: 120px;
+                top: 115px;
             }
 
             .process-step:nth-child(3) {
-                top: 140px;
+                top: 135px;
             }
 
             .process-step:nth-child(4) {
-                top: 160px;
+                top: 155px;
             }
 
             /* Map Merged Compact Alignment */
@@ -1387,8 +1615,8 @@
             }
 
             .map-container {
-                height: 350px;
-                min-height: 350px;
+                height: 340px;
+                min-height: 340px;
             }
 
             .territory-info {
@@ -1401,7 +1629,11 @@
                 box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.05);
             }
 
-            /* Form & Reviews Merged Alignment (Reverses stacking) */
+            .faq-container {
+                padding: 28px 22px;
+            }
+
+            /* Form & Reviews Merged Alignment (Reverses stacking so Quote comes first) */
             .reviews-quote-wrap {
                 display: flex;
                 flex-direction: column-reverse;
@@ -1409,17 +1641,41 @@
             }
 
             .quote-half {
-                padding: 80px 5vw 20px;
+                padding: 70px 5vw 20px;
+            }
+
+            .quote-box {
+                padding: 36px 24px;
             }
 
             .reviews-half {
-                padding: 20px 5vw 80px;
+                padding: 30px 5vw 75px;
                 background: transparent;
             }
 
+            .google-reviews-header {
+                border-bottom-color: rgba(255, 255, 255, 0.12);
+            }
+
+            .google-score-title {
+                color: #FFFFFF;
+            }
+
+            .google-score-sub {
+                color: rgba(255, 255, 255, 0.72);
+            }
+
+            .google-verify-btn {
+                color: #FFFFFF;
+            }
+
             .review-card {
-                background: rgba(255, 255, 255, 0.03);
-                border: 1px solid rgba(255, 255, 255, 0.05);
+                background: rgba(255, 255, 255, 0.05);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+            }
+
+            .verified-google-tag {
+                color: rgba(255, 255, 255, 0.65);
             }
 
             .review-text {
@@ -1549,43 +1805,76 @@
     <main>
         <!-- AWWWARDS HERO SECTION -->
         <section class="hero-alcove">
-            <!-- Desktop Background Video -->
-            <video autoplay muted loop playsinline class="hero-bg-video desktop-bg-vid">
-                <source src="living-room.mp4" type="video/mp4">
-            </video>
-            <!-- Phone & Tablet Full-Bleed Vertical Video -->
-            <video autoplay muted loop playsinline class="hero-bg-video mobile-bg-vid">
-                <source src="FHmainvid.mp4" type="video/mp4">
-            </video>
+            <!-- Desktop Background Video (Loaded ONLY on desktop so phone LTE stays fast) -->
+            <video muted loop playsinline webkit-playsinline preload="none" class="hero-bg-video desktop-bg-vid"
+                id="desktop-bg-video" data-src="living-room.mp4"></video>
+
+            <!-- Phone & Tablet Full-Bleed Vertical Video (Loaded IMMEDIATELY on phone/tablet) -->
+            <video autoplay muted loop playsinline webkit-playsinline preload="auto" class="hero-bg-video mobile-bg-vid"
+                id="mobile-hero-video"></video>
 
             <!-- Soft Bottom Scrim for Phone & Tablet Readability -->
             <div class="hero-mobile-scrim"></div>
 
             <!-- NEW AWWWARDS MOBILE & TABLET EDITORIAL HERO -->
             <div class="mobile-editorial-hero">
-                <div class="hero-eyebrow m-reveal">
-                    <span class="eyebrow-line"></span>
-                    <span>★ 5.0 Google &bull; Denver &amp; Lakewood</span>
-                </div>
-                <h1 class="hero-editorial-title m-reveal">
-                    Premium Carpet<br>Installation
-                </h1>
-                <p class="hero-editorial-desc m-reveal">
-                    Shop-at-home samples and wholesale mill pricing, installed by our in-house family crew.
-                </p>
-                <div class="hero-editorial-cta-wrap m-reveal">
-                    <a href="#quote" class="btn-luxury-primary hover-target">
-                        <span>Get Free Estimate</span>
-                        <span>&rarr;</span>
-                    </a>
-                    <div class="hero-editorial-footer">
-                        <a href="#process" class="hero-text-link hover-target">See Our Process</a>
-                        <span class="hero-scroll-hint">Scroll &darr;</span>
+                <!-- Flying 5.0 Google Review Pill (Tapping scrolls to real reviews) -->
+                <a href="#reviews" class="google-fly-badge hover-target">
+                    <span class="g-icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#4285F4"
+                                d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.3h6.45c-.28 1.49-1.12 2.75-2.38 3.6v2.99h3.85c2.25-2.07 3.57-5.12 3.57-8.62z" />
+                            <path fill="#34A853"
+                                d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.85-2.99c-1.07.72-2.44 1.15-4.08 1.15-3.14 0-5.8-2.12-6.75-4.97H1.28v3.08C3.25 21.27 7.31 24 12 24z" />
+                            <path fill="#FBBC05"
+                                d="M5.25 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.64H1.28C.46 8.26 0 10.08 0 12s.46 3.74 1.28 5.36l3.97-3.08z" />
+                            <path fill="#EA4335"
+                                d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.31 0 3.25 2.73 1.28 6.64l3.97 3.08c.95-2.85 3.61-4.97 6.75-4.97z" />
+                        </svg>
+                    </span>
+                    <span class="badge-copy">
+                        <span class="badge-stars">
+                            <span class="star-pop">★</span>
+                            <span class="star-pop">★</span>
+                            <span class="star-pop">★</span>
+                            <span class="star-pop">★</span>
+                            <span class="star-pop">★</span>
+                            <span class="badge-rating-num">5.0</span>
+                        </span>
+                        <span class="badge-sub">Verified Google Reviews &rarr;</span>
+                    </span>
+                </a>
+
+                <div class="hero-bottom-stack">
+                    <div class="hero-eyebrow m-reveal">
+                        <span class="eyebrow-line"></span>
+                        <span>Denver &amp; Lakewood Carpet Installers</span>
+                    </div>
+                    <h1 class="hero-editorial-title">
+                        <span class="line-mask"><span class="line-inner">Luxury Carpet,</span></span>
+                        <span class="line-mask"><span class="line-inner">Honest Pricing.</span></span>
+                    </h1>
+                    <p class="hero-editorial-desc m-reveal">
+                        We bring local warehouse samples to your door, measure for free, and install at fair
+                        independent-crew prices—without big-store markups.
+                    </p>
+                    <div class="hero-editorial-cta-wrap m-reveal">
+                        <a href="#quote" class="btn-luxury-primary hover-target">
+                            <span>Get Free Estimate</span>
+                            <span>&rarr;</span>
+                        </a>
+                        <div class="hero-editorial-footer">
+                            <a href="#process" class="hero-text-link hover-target">How It Works</a>
+                            <span class="hero-scroll-hint">
+                                <span class="scroll-pulse-dot"></span>
+                                <span>Scroll</span>
+                            </span>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- DESKTOP ALCOVE LAYOUT (Unchanged) -->
+            <!-- DESKTOP ALCOVE LAYOUT -->
             <div class="hero-focal-container">
                 <div class="focal-text">PREMIUM</div>
 
@@ -1594,223 +1883,287 @@
                     <div class="bracket tr"></div>
                     <div class="bracket bl"></div>
                     <div class="bracket br"></div>
-                    <!-- Desktop Video -->
-                    <video autoplay muted loop playsinline class="center-video desktop-center-vid">
-                        <source src="elite_comfort_final.mp4" type="video/mp4">
-                    </video>
+                    <!-- Desktop Video (Loaded ONLY on desktop) -->
+                    <video muted loop playsinline webkit-playsinline preload="none"
+                        class="center-video desktop-center-vid" id="desktop-center-video"
+                        data-src="elite_comfort_final.mp4"></video>
                 </div>
 
                 <div class="focal-text">CARPETS</div>
             </div>
 
             <div class="hero-actions gs-reveal">
-                <p class="hero-subtext">Expert in-house installation across Denver & Lakewood.</p>
+                <p class="hero-subtext">Local Denver & Lakewood Carpet Installation • Honest Installer Pricing</p>
                 <div class="btn-row">
                     <a href="#quote" class="btn-solid hover-target">Get Free Estimate</a>
-                    <a href="#process" class="btn-text hover-target">Our Process</a>
+                    <a href="#process" class="btn-text hover-target">How It Works</a>
                 </div>
             </div>
         </section>
 
-        <!-- OPTIONS GRID -->
+        <!-- INSTANT HERO VIDEO LOADER (Runs immediately before heavy animations load) -->
+        <script>
+            (function () {
+                const isMobileOrTablet = window.innerWidth <= 1024;
+                if (isMobileOrTablet) {
+                    const mVid = document.getElementById('mobile-hero-video');
+                    if (mVid) {
+                        mVid.muted = true;
+                        mVid.defaultMuted = true;
+                        mVid.setAttribute('playsinline', '');
+                        mVid.setAttribute('webkit-playsinline', '');
+                        mVid.src = 'FHmainvid.mp4';
+
+                        // Automatic backup in case the server file ends in uppercase .MP4
+                        mVid.addEventListener('error', function () {
+                            if (!mVid.dataset.triedUpper) {
+                                mVid.dataset.triedUpper = 'true';
+                                mVid.src = 'FHmainvid.MP4';
+                                mVid.load();
+                                mVid.play().catch(function () { });
+                            }
+                        });
+
+                        mVid.load();
+                        const playPromise = mVid.play();
+                        if (playPromise !== undefined) {
+                            playPromise.catch(function () {
+                                // Fallback if iPhone Low Power Mode blocks initial autoplay
+                                const startOnTouch = function () {
+                                    mVid.play().catch(function () { });
+                                    window.removeEventListener('touchstart', startOnTouch);
+                                    window.removeEventListener('click', startOnTouch);
+                                };
+                                window.addEventListener('touchstart', startOnTouch, { passive: true });
+                                window.addEventListener('click', startOnTouch);
+                            });
+                        }
+                    }
+                } else {
+                    const dBg = document.getElementById('desktop-bg-video');
+                    const dCenter = document.getElementById('desktop-center-video');
+                    [dBg, dCenter].forEach(function (v) {
+                        if (v && v.dataset.src) {
+                            v.muted = true;
+                            v.src = v.dataset.src;
+                            v.load();
+                            v.play().catch(function () { });
+                        }
+                    });
+                }
+            })();
+        </script>
+
+        <!-- CARPET & FLOORING OPTIONS (ACCURATE TO YOUR REAL BUSINESS) -->
         <section class="options-section">
             <div class="section-header gs-fade-up">
                 <span class="section-tag"
-                    style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">Our
-                    Products</span>
-                <h2>Flooring Options for Denver Homes</h2>
-                <p>We source heavy-weight carpets and durable hard surfaces directly from designer mills, cutting out
-                    the middleman to pass the unbeatable value on to you.</p>
+                    style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">Carpet
+                    Options</span>
+                <h2>Real Carpet Options for Every Budget</h2>
+                <p>We pull carpet directly from trusted local Denver warehouses like Carpet Exchange using our wholesale
+                    contractor account—so you get great carpet without paying big-store prices.</p>
             </div>
 
             <div class="options-grid">
                 <div class="option-card gs-stagger-up hover-target">
-                    <div class="option-icon"><svg viewBox="0 0 24 24">
-                            <path d="M21 3H3v18h18V3zM5 19V5h14v14H5zm10-7H9v2h6v-2zm0-4H9v2h6V8z" />
-                        </svg></div>
-                    <h3>Premium Carpet & Pad</h3>
-                    <p>Experience maximum comfort with dense, heavy nylon built for high-traffic living spaces. Every
-                        installation includes high-density, spill-resistant padding to guarantee a true "walking on
-                        clouds" feel.</p>
+                    <span class="tier-label">01 • Lowest Price</span>
+                    <h3>Builder-Grade Carpet</h3>
+                    <p>We always bring our clean, single-woven builder-grade samples first so you can see the most
+                        affordable out-the-door quote. Perfect for bedrooms, rentals, home sales, or fresh
+                        budget-friendly upgrades.</p>
                 </div>
                 <div class="option-card gs-stagger-up hover-target">
-                    <div class="option-icon"><svg viewBox="0 0 24 24">
-                            <path d="M3 13h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z" />
-                        </svg></div>
-                    <h3>Luxury Vinyl Plank</h3>
-                    <p>Perfect for kitchens and basements. LVP features a rigid core that mimics authentic hardwood but
-                        offers 100% waterproof and scratch-resistant durability against pets, kids, and Colorado
-                        winters.</p>
+                    <span class="tier-label">02 • Most Popular Upgrade</span>
+                    <h3>Double-Woven Plush Synthetic</h3>
+                    <p>Want something thicker and softer under your feet? We bring upgraded double-woven synthetic
+                        samples from the same local warehouse for extra comfort, richer color, and stronger daily wear.
+                    </p>
                 </div>
                 <div class="option-card gs-stagger-up hover-target">
-                    <div class="option-icon"><svg viewBox="0 0 24 24">
-                            <path
-                                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 10h2v7H7zm4-3h2v10h-2zm4 6h2v4h-2z" />
-                        </svg></div>
-                    <h3>Custom Stairs & Pattern Matching</h3>
-                    <p>Expert geometric pattern matching keeps complex seams invisible. We provide architectural
-                        Hollywood and Waterfall wraps perfectly tailored on every single step.</p>
+                    <span class="tier-label">03 • Heavy Traffic</span>
+                    <h3>Upgraded Nylon &amp; Specialty Orders</h3>
+                    <p>For busy hallways, kids, pets, or custom requests like nylon or wool, we can pull specialty
+                        samples directly through our warehouse contractor account and give you an honest quote before we
+                        order.</p>
                 </div>
                 <div class="option-card gs-stagger-up hover-target">
-                    <div class="option-icon"><svg viewBox="0 0 24 24">
-                            <path
-                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
-                        </svg></div>
-                    <h3>Wholesale Value & Tear-Outs</h3>
-                    <p>Access our premium lines directly from American mills. We handle complete tear-outs, proper
-                        disposal of old materials, and can move basic furniture for a simple flat fee.</p>
+                    <span class="tier-label">04 • Hard Surfaces</span>
+                    <h3>Luxury Vinyl Plank (LVP)</h3>
+                    <p>Need waterproof flooring for a basement, kitchen, or entryway? We also install durable,
+                        scratch-resistant LVP that gives you the look of hardwood without the maintenance.</p>
                 </div>
             </div>
         </section>
 
-        <!-- HOW IT WORKS (VIDEO BACKGROUND & STICKY STACKING) -->
+        <!-- HOW IT WORKS (YOUR REAL 4-STEP PROCESS) -->
         <section id="process" class="process-section">
-            <video autoplay muted loop playsinline class="process-bg-video">
-                <source src="every_dayhome.mp4" type="video/mp4">
-            </video>
+            <video muted loop playsinline webkit-playsinline preload="none" class="process-bg-video lazy-video"
+                data-src="every_dayhome.mp4"></video>
             <div class="process-overlay"></div>
 
             <div class="process-container">
                 <div class="section-header gs-fade-up" style="margin-bottom: 40px;">
                     <span
                         style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">Simple
-                        & Transparent</span>
+                        &amp; Straightforward</span>
                     <h2 style="color: var(--text-light);">How It Works</h2>
-                    <p style="color: rgba(255,255,255,0.8);">We eliminated the frustrating showroom process to get your
-                        home upgraded faster.</p>
+                    <p style="color: rgba(255,255,255,0.82);">No high-pressure salesmen, no showroom markups—just a
+                        simple local process from first text to finished floor.</p>
                 </div>
 
                 <div class="process-grid">
                     <div class="process-step gs-stagger-up hover-target">
                         <span class="step-number">01</span>
                         <div class="step-content">
-                            <h3>Reach Out</h3>
-                            <p>Call or fill out our quick estimate form. Tell us about your project, whether it is a
-                                single bedroom or an entire home.</p>
+                            <h3>Send Your Address</h3>
+                            <p>Call, text, or fill out the quick form below with your address and which rooms you want
+                                done.</p>
                         </div>
                     </div>
                     <div class="process-step gs-stagger-up hover-target">
                         <span class="step-number">02</span>
                         <div class="step-content">
-                            <h3>Shop at Home</h3>
-                            <p>We bring premium samples directly to your door so you can see them in your own lighting
-                                and against your actual furniture.</p>
+                            <h3>Free Measure &amp; Samples</h3>
+                            <p>We come to your home, measure every room accurately, and let you feel our budget-friendly
+                                and upgraded samples right in your own lighting.</p>
                         </div>
                     </div>
                     <div class="process-step gs-stagger-up hover-target">
                         <span class="step-number">03</span>
                         <div class="step-content">
-                            <h3>Honest Quote</h3>
-                            <p>We laser-measure the space and give you an exact, transparent quote with zero hidden fees
-                                or high-pressure sales tactics.</p>
+                            <h3>Fair Installer Quote</h3>
+                            <p>Because we are a lean local crew—not a giant franchise like Empire—we keep our prices
+                                fair and competitive with independent installers.</p>
                         </div>
                     </div>
                     <div class="process-step gs-stagger-up hover-target">
                         <span class="step-number">04</span>
                         <div class="step-content">
-                            <h3>Expert Install</h3>
-                            <p>Our in-house family crew arrives on time, preps the floor, installs the carpet, and
-                                leaves your home absolutely spotless.</p>
+                            <h3>Clean Installation</h3>
+                            <p>We pick up your carpet from the warehouse, tear out the old flooring, power-stretch the
+                                new carpet tight, and leave your home clean.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- VISUAL SERVICES GRID -->
+        <!-- CLEAN LUXURY SERVICES GRID (NO DUPLICATE VIDEOS) -->
         <section class="services-section">
             <div class="section-header gs-fade-up">
                 <span
-                    style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">Professional
-                    Services</span>
-                <h2>Flooring Services in Lakewood & Denver</h2>
+                    style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">What
+                    We Do</span>
+                <h2>Carpet Services in Lakewood &amp; Denver</h2>
+                <p>Everything handled start to finish by our local crew—no guesswork and no hidden fees.</p>
             </div>
 
             <div class="services-grid">
-                <div class="service-card gs-stagger-up hover-target" style="padding: 0;">
-                    <div class="service-media">
-                        <video src="seam-video.mp4" autoplay loop muted playsinline></video>
+                <div class="service-card gs-stagger-up hover-target">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 15h10v2H7zm0-4h10v2H7zm0-4h10v2H7z" />
+                        </svg>
                     </div>
                     <div class="service-content">
-                        <h3>In-House Installation</h3>
-                        <p>We do not outsource to shady sub-contractors. Your project is handled start to finish by our
-                            highly experienced, in-house family installation crew. Same faces, guaranteed quality.</p>
+                        <h3>Full Carpet Installation</h3>
+                        <p>Bedrooms, basements, hallways, and whole homes. We install fresh padding, check tack strips,
+                            and power-stretch every room tight so it stays smooth for years.</p>
                     </div>
                 </div>
-                <div class="service-card gs-stagger-up hover-target" style="padding: 0;">
-                    <div class="service-media">
-                        <video src="living-room.mp4" autoplay loop muted playsinline></video>
+
+                <div class="service-card gs-stagger-up hover-target">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-4 14h2v-4h-4v2h2v2zm-4-4h2V9H9v2h2v2zm-4-4h2V7H7v2z" />
+                        </svg>
                     </div>
                     <div class="service-content">
-                        <h3>Shop at Home</h3>
-                        <p>Why go to a showroom? We bring our curated material samples directly to your Lakewood or
-                            Denver home to view in your specific lighting.</p>
+                        <h3>Custom Stairs &amp; Landings</h3>
+                        <p>Clean, tight stair wraps—both Waterfall and Hollywood styles—with invisible seams and neat
+                            edges along every single step and spindle.</p>
                     </div>
                 </div>
-                <div class="service-card gs-stagger-up hover-target" style="padding: 0;">
-                    <div class="service-media">
-                        <video src="custom-stepz.mp4" autoplay loop muted playsinline></video>
+
+                <div class="service-card gs-stagger-up hover-target">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" />
+                        </svg>
                     </div>
                     <div class="service-content">
-                        <h3>Furniture & Tear-Out</h3>
-                        <p>We handle the heavy lifting. We offer basic furniture moving for a simple fee, alongside
-                            complete tear-out and disposal of your old, worn-out flooring.</p>
+                        <h3>Tear-Out &amp; Haul-Away</h3>
+                        <p>Don't touch a crowbar. We rip out your old worn carpet and pad, roll it all up, and haul
+                            everything away for disposal as part of your job.</p>
                     </div>
                 </div>
-                <div class="service-card gs-stagger-up hover-target" style="padding: 0;">
-                    <div class="service-media">
-                        <img src="power-stretch.JPG" alt="Power Stretching Measurement">
+
+                <div class="service-card gs-stagger-up hover-target">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M20 9V7c0-1.1-.9-2-2-2H6c-1.1 0-2 .9-2 2v2c-1.1 0-2 .9-2 2v5h1.33L4 19h1l.67-2h12.67l.66 2h1l.67-3H22v-5c0-1.1-.9-2-2-2zm-2 0H6V7h12v2z" />
+                        </svg>
                     </div>
                     <div class="service-content">
-                        <h3>Free Measurement</h3>
-                        <p>Accurate laser measurements at no charge. We calculate exactly what you need with zero
-                            obligation and zero high-pressure sales tactics.</p>
+                        <h3>Re-Stretching &amp; Furniture</h3>
+                        <p>We fix ripples, wrinkles, and pet damage with proper power-stretching—and offer optional
+                            furniture moving for a simple per-room fee ($0 for empty rooms).</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- CRAFTSMANSHIP GALLERY -->
+        <!-- CRAFTSMANSHIP GALLERY (LAZY-LOADED SO HERO STAYS INSTANT) -->
         <section class="gallery-section">
             <div class="section-header gs-fade-up">
                 <span
                     style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">Our
                     Work</span>
                 <h2>Craftsmanship Gallery</h2>
+                <p>Real installs, tight seams, and clean stair work across Denver and Lakewood.</p>
             </div>
             <div class="gallery-grid">
                 <div class="gallery-item gs-scale-up hover-target">
-                    <video src="custom-stepz.mp4" autoplay loop muted playsinline class="gallery-media"></video>
+                    <video data-src="custom-stepz.mp4" loop muted playsinline webkit-playsinline preload="none"
+                        class="gallery-media lazy-video"></video>
                     <div class="gallery-info">
                         <h3>Custom Stairs</h3>
                     </div>
                 </div>
                 <div class="gallery-item gs-scale-up hover-target">
-                    <video src="carpet-steps.mp4" autoplay loop muted playsinline class="gallery-media"></video>
+                    <video data-src="carpet-steps.mp4" loop muted playsinline webkit-playsinline preload="none"
+                        class="gallery-media lazy-video"></video>
                     <div class="gallery-info">
                         <h3>Waterfall Wraps</h3>
                     </div>
                 </div>
                 <div class="gallery-item gs-scale-up hover-target">
-                    <video src="seam-video.mp4" autoplay loop muted playsinline class="gallery-media"></video>
+                    <video data-src="seam-video.mp4" loop muted playsinline webkit-playsinline preload="none"
+                        class="gallery-media lazy-video"></video>
                     <div class="gallery-info">
                         <h3>Invisible Seams</h3>
                     </div>
                 </div>
                 <div class="gallery-item gs-scale-up hover-target">
-                    <video src="property_pro_WIDE.mp4" autoplay loop muted playsinline class="gallery-media"></video>
+                    <video data-src="property_pro_WIDE.mp4" loop muted playsinline webkit-playsinline preload="none"
+                        class="gallery-media lazy-video"></video>
                     <div class="gallery-info">
                         <h3>Rental Turnarounds</h3>
                     </div>
                 </div>
                 <div class="gallery-item gs-scale-up hover-target">
-                    <img src="power-stretch.JPG" alt="Power Stretching" class="gallery-media">
+                    <img src="power-stretch.JPG" loading="lazy" alt="Power Stretching" class="gallery-media">
                     <div class="gallery-info">
                         <h3>Power Stretching</h3>
                     </div>
                 </div>
                 <div class="gallery-item gs-scale-up hover-target">
-                    <video src="every_dayhome.mp4" autoplay loop muted playsinline class="gallery-media"></video>
+                    <video data-src="every_dayhome.mp4" loop muted playsinline webkit-playsinline preload="none"
+                        class="gallery-media lazy-video"></video>
                     <div class="gallery-info">
                         <h3>Family Rooms</h3>
                     </div>
@@ -1818,7 +2171,7 @@
             </div>
             <div style="text-align: center; margin-top: 30px;">
                 <a href="gallery.html" class="btn-solid hover-target gs-fade-up"
-                    style="background: transparent; color: var(--bg-slate-teal); border-color: var(--bg-slate-teal);">View
+                    style="background: transparent; color: var(--bg-slate-teal); border: 2px solid var(--bg-slate-teal);">View
                     Full Gallery</a>
             </div>
         </section>
@@ -1832,12 +2185,12 @@
             </div>
             <div class="territory-info">
                 <span class="gs-fade-up"
-                    style="color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px; display: block;">Our
-                    Territory</span>
-                <h2 class="gs-fade-up">Proudly elevating spaces across the Colorado Metro.</h2>
+                    style="color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px; display: block;">Service
+                    Area</span>
+                <h2 class="gs-fade-up">Serving homeowners across Lakewood &amp; Denver Metro.</h2>
                 <div class="region-list">
                     <div class="region gs-stagger-right hover-target">
-                        <h4>Lakewood & West</h4>
+                        <h4>Lakewood &amp; West</h4>
                         <p>Lakewood, Belmar, Golden, Applewood, Wheat Ridge, Arvada</p>
                     </div>
                     <div class="region gs-stagger-right hover-target">
@@ -1852,75 +2205,124 @@
             </div>
         </section>
 
-        <!-- FAQ ACCORDION SECTION -->
+        <!-- FAQ ACCORDION SECTION (HONEST & REAL) -->
         <section class="faq-section">
             <div class="section-header gs-fade-up">
                 <span
-                    style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">Information</span>
+                    style="justify-content: center; display: flex; color: var(--brand-gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px;">Common
+                    Questions</span>
                 <h2>Frequently Asked Questions</h2>
             </div>
             <div class="faq-container gs-fade-up">
                 <div class="faq-item hover-target">
+                    <div class="faq-question">Why are your prices lower than big carpet stores? <span
+                            class="faq-icon">+</span></div>
+                    <div class="faq-answer">We don't pay for giant showrooms, TV ads, or commissioned sales reps. We
+                        pull carpet directly from local Denver warehouses like Carpet Exchange using our wholesale
+                        contractor account and keep our pricing right in line with independent local installers.</div>
+                </div>
+                <div class="faq-item hover-target">
+                    <div class="faq-question">What kind of carpet samples do you bring? <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">We start by showing you our clean, budget-friendly builder-grade carpet
+                        (single-woven) so you see the lowest price first. If you want something softer or heavier, we
+                        bring upgraded double-woven synthetic or nylon options from the same local warehouse.</div>
+                </div>
+                <div class="faq-item hover-target">
                     <div class="faq-question">Do you move furniture? <span class="faq-icon">+</span></div>
-                    <div class="faq-answer">Yes, we can move basic furniture as an added service for a simple fee. We
-                        require homeowners to remove all small breakables, electronics, and clear the tops of surfaces
-                        before our crew arrives.</div>
+                    <div class="faq-answer">Yes. We charge a simple $50 per-room fee to move large furniture like beds,
+                        dressers, and couches. Empty rooms are $0. We just ask that you remove small breakables,
+                        electronics, and clear closet floors before we arrive.</div>
                 </div>
                 <div class="faq-item hover-target">
-                    <div class="faq-question">Do you haul away the old carpet? <span class="faq-icon">+</span></div>
-                    <div class="faq-answer">Absolutely. Our tear-out service includes ripping up your old flooring,
-                        rolling it up, and hauling it away for proper disposal so you don't have to worry about a thing.
-                    </div>
-                </div>
-                <div class="faq-item hover-target">
-                    <div class="faq-question">How long does installation usually take? <span class="faq-icon">+</span>
-                    </div>
-                    <div class="faq-answer">Most standard residential installations (3-4 bedrooms and a hallway) are
-                        completed in a single day by our experienced in-house crew. Custom stairs or massive whole-home
-                        projects may require two days.</div>
-                </div>
-                <div class="faq-item hover-target">
-                    <div class="faq-question">Are you licensed and insured? <span class="faq-icon">+</span></div>
-                    <div class="faq-answer">Yes. Floor Harmony LLC is fully licensed and insured to operate within the
-                        state of Colorado, protecting both your property and our family crew during every project.</div>
+                    <div class="faq-question">How do payments and scheduling work? <span class="faq-icon">+</span></div>
+                    <div class="faq-answer">Once you pick your carpet and approve the quote, we collect half upfront to
+                        order your materials from the warehouse and lock in your date. The remaining balance is paid
+                        when the job is finished and you're happy with the install.</div>
                 </div>
             </div>
         </section>
 
-        <!-- REVIEWS & QUOTE SPLIT -->
+        <!-- GOOGLE REVIEWS & QUOTE SPLIT -->
         <section id="quote" class="reviews-quote-wrap">
-            <div class="reviews-half">
-                <div class="review-card gs-stagger-right hover-target">
-                    <div class="dynamic-stars">★★★★★</div>
-                    <p class="review-text">"The attention to detail on our Lakewood property was entirely unmatched.
-                        Floor Harmony completely transformed the space and finished ahead of schedule."</p>
-                    <p class="review-author">- Sarah M.</p>
+            <div class="reviews-half" id="reviews">
+                <!-- VERIFIED GOOGLE RATING HEADER -->
+                <div class="google-reviews-header gs-fade-up">
+                    <div class="google-score-box">
+                        <span class="g-icon-wrap"
+                            style="width: 36px; height: 36px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
+                            <svg viewBox="0 0 24 24" style="width: 22px; height: 22px;">
+                                <path fill="#4285F4"
+                                    d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.3h6.45c-.28 1.49-1.12 2.75-2.38 3.6v2.99h3.85c2.25-2.07 3.57-5.12 3.57-8.62z" />
+                                <path fill="#34A853"
+                                    d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.85-2.99c-1.07.72-2.44 1.15-4.08 1.15-3.14 0-5.8-2.12-6.75-4.97H1.28v3.08C3.25 21.27 7.31 24 12 24z" />
+                                <path fill="#FBBC05"
+                                    d="M5.25 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.64H1.28C.46 8.26 0 10.08 0 12s.46 3.74 1.28 5.36l3.97-3.08z" />
+                                <path fill="#EA4335"
+                                    d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.31 0 3.25 2.73 1.28 6.64l3.97 3.08c.95-2.85 3.61-4.97 6.75-4.97z" />
+                            </svg>
+                        </span>
+                        <div>
+                            <div class="google-score-title">5.0 ★★★★★</div>
+                            <div class="google-score-sub">Floor Harmony on Google</div>
+                        </div>
+                    </div>
+                    <!-- REPLACE PASTE_YOUR_GOOGLE_PROFILE_LINK_HERE WITH YOUR GOOGLE BUSINESS LINK -->
+                    <a href="PASTE_YOUR_GOOGLE_PROFILE_LINK_HERE" target="_blank" rel="noopener"
+                        class="google-verify-btn hover-target">
+                        Read All on Google &rarr;
+                    </a>
                 </div>
+
+                <!-- PASTE YOUR REAL GOOGLE REVIEWS BELOW (Replace text & names with your real customers) -->
                 <div class="review-card gs-stagger-right hover-target">
-                    <div class="dynamic-stars">★★★★★</div>
-                    <p class="review-text">"It is so hard finding honest contractors. Their in-house crew was
-                        professional, fast, and their direct pricing beat every big-box store quote we had."</p>
-                    <p class="review-author">- David R., Denver</p>
+                    <div class="review-top-row">
+                        <div class="dynamic-stars">★★★★★</div>
+                        <span class="verified-google-tag">Google Review</span>
+                    </div>
+                    <p class="review-text">"The guys were super nice, and fast !! They did a restretch for me and it looks amazing , came the next day from when I had originally asked about it. Definitely recommend their services !!"</p>
+                    <p class="review-author">— Verified Google Customer</p>
+                </div>
+
+                <div class="review-card gs-stagger-right hover-target">
+                    <div class="review-top-row">
+                        <div class="dynamic-stars">★★★★★</div>
+                        <span class="verified-google-tag">Google Review</span>
+                    </div>
+                    <p class="review-text">"I had a fantastic experience! They delivered exactly what I was looking for at a very fair price, and their communication throughout the process was excellent. I wouldn't hesitate to use their services again and gladly recommend them to others."</p>
+                    <p class="review-author">— Verified Google Customer</p>
+                </div>
+
+                <div style="margin-top: 6px;">
+                    <a href="https://share.google/kC4juOxrpUXJP8eHa" target="_blank" rel="noopener"
+                        style="font-size: 0.78rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--brand-gold); border-bottom: 1px solid var(--brand-gold); padding-bottom: 3px;">
+                        See More 5-Star Reviews on Google &rarr;
+                    </a>
                 </div>
             </div>
 
             <div class="quote-half">
                 <div class="quote-box gs-scale-up">
                     <h2>Get a Free Estimate</h2>
+                    <p class="quote-sub">Send your info and we'll reach out to schedule a free measure &amp; bring
+                        samples to your door.</p>
                     <form id="actual-quote-form" class="quote-form hover-target"
                         action="https://formspree.io/f/maqleybw" method="POST">
                         <input type="hidden" name="_next" value="https://emmanuel-valencia.github.io/thank-you.html">
                         <input type="text" name="name" placeholder="First & Last Name" required>
                         <input type="tel" name="phone" placeholder="Phone Number" required>
                         <input type="email" name="email" placeholder="Email Address" required>
+                        <input type="text" name="address" placeholder="City or Zip Code (e.g. Lakewood 80214)">
                         <select name="carpet-selection" required>
-                            <option value="" disabled selected>What project are you looking at?</option>
-                            <option value="Residential Carpet">Residential Carpet Install</option>
-                            <option value="Luxury Vinyl Plank">Luxury Vinyl Plank (LVP)</option>
-                            <option value="Custom Stairs">Custom Stairs / Runners</option>
-                            <option value="Rental Property">Rental Property Turnaround</option>
+                            <option value="" disabled selected>What project do you need a quote for?</option>
+                            <option value="Builder-Grade Carpet (Lowest Price)">Builder-Grade Carpet (Lowest Price)
+                            </option>
+                            <option value="Upgraded Double-Woven / Plush Carpet">Upgraded Plush Carpet</option>
+                            <option value="Custom Stairs / Hallways">Custom Stairs &amp; Hallways</option>
+                            <option value="Carpet Re-Stretch or Repair">Carpet Re-Stretch or Repair</option>
+                            <option value="Luxury Vinyl Plank (LVP)">Luxury Vinyl Plank (LVP)</option>
                         </select>
-                        <button type="submit" class="quote-btn hover-target">Submit Request</button>
+                        <button type="submit" class="quote-btn hover-target">Request Free Measure</button>
                     </form>
                 </div>
             </div>
@@ -1930,11 +2332,11 @@
     <!-- FOOTER -->
     <footer>
         <img src="floorharmony_braided_logo.png" alt="Floor Harmony Logo" class="footer-logo gs-fade-up">
-        <p class="gs-fade-up" style="margin-bottom: 20px; color: rgba(255,255,255,0.7);">Professional Direct
-            Installation • Serving Denver & Lakewood Metro</p>
+        <p class="gs-fade-up" style="margin-bottom: 20px; color: rgba(255,255,255,0.7);">Honest Local Carpet
+            Installation • Serving Denver &amp; Lakewood Metro</p>
         <div class="footer-bottom">
             <span>&copy; 2026 Floor Harmony LLC. All Rights Reserved.</span>
-            <span>Serving the Colorado Front Range</span>
+            <span>(303) 913-0327 &bull; Lakewood &amp; Denver, CO</span>
         </div>
     </footer>
 
@@ -1989,7 +2391,7 @@
                 }
             });
 
-            // 4. GSAP Advanced Mobile Menu (WITH DEDICATED CLOSE BUTTON)
+            // 4. GSAP Mobile Menu
             const mobileToggle = document.getElementById('mobile-toggle');
             const menuLinks = document.querySelectorAll('.mobile-overlay-links a');
             const closeOverlayBtn = document.getElementById('close-overlay');
@@ -2023,7 +2425,7 @@
                 });
             });
 
-            // 5. ADVANCED GSAP SCROLL REVEALS
+            // 5. AWWWARDS HERO & SCROLL REVEALS
             gsap.registerPlugin(ScrollTrigger);
 
             // Desktop Hero Reveal
@@ -2032,15 +2434,19 @@
                 .to('.focal-text', { opacity: 1, y: 0, duration: 1, ease: "power3.out", stagger: 0.2 }, "-=1")
                 .to('.hero-actions', { opacity: 1, y: 0, duration: 1, ease: "power2.out" }, "-=0.5");
 
-            // Mobile & Tablet Editorial Hero Reveal (Fast & Smooth)
-            gsap.to('.m-reveal', {
-                opacity: 1,
-                y: 0,
-                duration: 0.9,
-                stagger: 0.12,
-                delay: 0.15,
-                ease: "power3.out"
-            });
+            // Mobile & Tablet Awwwards Editorial Choreography
+            const mobileTl = gsap.timeline({ delay: 0.1 });
+            mobileTl
+                // 1. Slow cinematic camera settle on the carpet video
+                .to('.mobile-bg-vid', { scale: 1, duration: 2.4, ease: "power2.out" }, 0)
+                // 2. 5.0 Google Review Pill flies in with a luxury spring
+                .to('.google-fly-badge', { opacity: 1, x: 0, scale: 1, duration: 0.85, ease: "back.out(1.4)" }, 0.15)
+                // 3. Each gold star pops in sequentially
+                .to('.star-pop', { opacity: 1, scale: 1, duration: 0.35, stagger: 0.07, ease: "back.out(2)" }, 0.45)
+                // 4. Masked Cinzel headline glides smoothly up
+                .to('.line-inner', { y: "0%", duration: 0.9, stagger: 0.14, ease: "power4.out" }, 0.25)
+                // 5. Eyebrow, description & shimmering CTA button rise cleanly
+                .to('.m-reveal', { opacity: 1, y: 0, duration: 0.8, stagger: 0.12, ease: "power3.out" }, 0.45);
 
             document.querySelectorAll('.gs-fade-up').forEach(elem => {
                 gsap.fromTo(elem,
@@ -2107,11 +2513,38 @@
                 });
             });
 
-            // 7. Local Video Speed Control
-            const cinematicVideos = document.querySelectorAll('.gallery-media, .center-video, .mobile-bg-vid, .process-bg-video, .service-media video');
-            cinematicVideos.forEach(video => {
-                if (video.tagName === 'VIDEO') video.playbackRate = 0.8;
-            });
+            // 7. Lazy-Load Below-the-Fold Videos (Keeps Hero Video Instant on LTE)
+            const lazyVideos = document.querySelectorAll('.lazy-video');
+            if ('IntersectionObserver' in window) {
+                const videoObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const vid = entry.target;
+                            if (vid.dataset.src && !vid.src) {
+                                vid.muted = true;
+                                vid.src = vid.dataset.src;
+                                vid.playbackRate = 0.85;
+                                vid.load();
+                                vid.play().catch(() => { });
+                            }
+                            observer.unobserve(vid);
+                        }
+                    });
+                }, { rootMargin: '250px 0px' });
+
+                lazyVideos.forEach(v => videoObserver.observe(v));
+            } else {
+                lazyVideos.forEach(v => {
+                    if (v.dataset.src) {
+                        v.src = v.dataset.src;
+                        v.play().catch(() => { });
+                    }
+                });
+            }
+
+            // Slightly smooth playback speed on hero videos
+            const heroVids = document.querySelectorAll('#mobile-hero-video, #desktop-center-video');
+            heroVids.forEach(v => { v.playbackRate = 0.85; });
 
             // 8. Formspree Logic
             const contactForm = document.getElementById('actual-quote-form');
